@@ -1,0 +1,180 @@
+{
+  "longitude": 74.2905391,
+  "input_id": "fc443c47-f698-410a-80f2-24f37d447971",
+  "link": "https://www.google.com/maps/place/Al+Ghazi+Law+Associates/data=!4m7!3m6!1s0x39191dba0ca05a83:0x4d4902a88eeae3f9!8m2!3d31.6220941!4d74.2905391!16s%2Fg%2F11tmm_hbm4!19sChIJg1qgDLodGTkR-ePqjqgCSU0?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "5568985337195848697",
+  "title": "Al Ghazi Law Associates",
+  "categories": [
+    "Law firm"
+  ],
+  "category": "Law firm",
+  "address": "Last street Senior, Sector, Lahore, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "9 AM–12:30 PM"
+    ],
+    "Monday": [
+      "9 AM–4 PM"
+    ],
+    "Saturday": [
+      "9 AM–4 PM"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "9 AM–4 PM"
+    ],
+    "Tuesday": [
+      "9 AM–4 PM"
+    ],
+    "Wednesday": [
+      "9 AM–4 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 304 4370516",
+  "plus_code": "J7CR+R6 Lahore, Pakistan",
+  "review_count": 4,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 4
+  },
+  "latitude": 31.622094099999998,
+  "longtitude": 74.2905391,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLftqquerGRZ2XMtM2tWPNHyT5CqMcsZWjwNjPuypAgxWiV0l7eSE4_PcmVA8tvtT16vZcsg1rr4t9Y1S8LbDwNBhLheuikimfeTMYk6tiMIChm0Vtp4IZCJVohiMUfrermVQbQU=w408-h725-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x39191dba0ca05a83:0x4d4902a88eeae3f9",
+  "street_view_url": "",
+  "place_id": "ChIJg1qgDLodGTkR-ePqjqgCSU0",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "105793870355343030613",
+    "name": "Al Ghazi Law Associates (Owner)",
+    "link": "https://www.google.com/maps/contrib/105793870355343030613"
+  },
+  "complete_address": {
+    "borough": "Sector",
+    "street": "Last street Senior",
+    "city": "Lahore",
+    "postal_code": "",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible seating",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible restroom",
+          "enabled": false
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Raffi Jan",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKCikd_px28lEUz4p6SSpK3-OxrfNVwgCqvesKROQ5FDAbTtQ=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "One of the best law firm. Keep it up",
+      "Images": null,
+      "When": "4 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQtNGFEOFZnEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/114833297642960236233/reviews?hl=en-US",
+      "posted_at_unix_micros": 1669927759598478,
+      "updated_at_unix_micros": 1669927759598478,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "One of the best law firm. Keep it up",
+      "text_translated": "",
+      "published_at": "2022-12-01T20:49:19.598478Z"
+    },
+    {
+      "Name": "Basharat Hussain",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJGI_jrn4QesxB_Pc0pAGTEIdqKCaEclb477ilEIzlXUxj3WA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Good services.",
+      "Images": null,
+      "When": "3 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSURCdUt1MzV3RRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/103911417125486504235/reviews?hl=en-US",
+      "posted_at_unix_micros": 1673429089402958,
+      "updated_at_unix_micros": 1673429089402958,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Good services.",
+      "text_translated": "",
+      "published_at": "2023-01-11T09:24:49.402958Z"
+    },
+    {
+      "Name": "Hassan Ali",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJ-jSH0D2mWF8n1V2Lo2FCTTfzQyQf8Dd6BhJy7gPbzA4kJGw=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "،❣️",
+      "Images": null,
+      "When": "4 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQtNGVEU1hREAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/104994618184063114944/reviews?hl=en-US",
+      "posted_at_unix_micros": 1669927908648985,
+      "updated_at_unix_micros": 1669927908648985,
+      "language": "en-US",
+      "translated_lang": "",
+      "text_original": "،❣️",
+      "text_translated": "",
+      "published_at": "2022-12-01T20:51:48.648985Z"
+    },
+    {
+      "Name": "Ahmad",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjUmxFprd-lVZT61Esu_dSp7SPw4dxbPgrP0xbMKEHRaPbXDl_8=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "",
+      "Images": null,
+      "When": "6 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT210cVdEaEVOVFpCWTJ3NVRXZFdhbUo0TURFMFZYYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/117622510929122887389/reviews?hl=en-US",
+      "posted_at_unix_micros": 1778966348481755,
+      "updated_at_unix_micros": 1778966348481755,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2026-05-16T21:19:08.481755Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
